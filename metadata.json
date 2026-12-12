@@ -1,0 +1,6 @@
+{
+  "name": "Goalkeeper Battle 2027 (HK)",
+  "description": "Mobile-first 3D 1v1 Goalkeeper Battle tournament set in Hong Kong 2027 with official 6-second shot clock, Reject Area rebounds, and 11m penalty rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

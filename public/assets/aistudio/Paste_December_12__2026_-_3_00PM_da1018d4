@@ -1,0 +1,595 @@
+<div data-view-component="true" class="Layout-main">        
+
+  <div data-view-component="true" class="Subhead">
+  <h2 data-view-component="true" class="Subhead-heading Subhead-heading--large">GitHub Pages</h2>
+  
+  
+</div>  <p><a class="Link--inTextBlock" href="https://pages.github.com">GitHub Pages</a> is designed to host your personal, organization, or project pages from a GitHub repository.</p>
+
+  
+
+
+          <div class="Box mb-2 tmp-p-3 gap-3 d-flex flex-items-center flex-wrap">
+    <div class="d-flex flex-column flex-auto" style="max-width: 550px">
+      <span class="text-bold">Your site is live at <a class="Link--inTextBlock" href="https://istem-ai.github.io/GKB/">https://istem-ai.github.io/GKB/</a></span>
+        <span class="f6 color-fg-muted m-0">
+          Last <a class="Link--inTextBlock" href="/iSTEM-AI/GKB/actions/runs/49029075481">deployed</a>
+          by <img class="v-align-middle avatar-user" src="https://avatars.githubusercontent.com/u/335783923?s=28&amp;v=4" width="14" height="14" alt="@iSTEM-AI"> <a class="Link--inTextBlock" href="/iSTEM-AI">iSTEM-AI</a>
+            <relative-time tense="past" datetime="2026-12-12T14:50:19-07:00" data-view-component="true" title="Dec 12, 2026, 14:50 PDT"><template shadowrootmode="open"><span part="root">9 minutes ago</span></template>December 12, 2026 14:50</relative-time>
+        </span>
+    </div>
+
+    <div class="d-flex flex-nowrap gap-2">
+        <a href="https://istem-ai.github.io/GKB/" target="_blank" data-view-component="true" class="flex-self-start btn">    <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-link-external">
+    <path d="M3.75 2h3.5a.75.75 0 0 1 0 1.5h-3.5a.25.25 0 0 0-.25.25v8.5c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25v-3.5a.75.75 0 0 1 1.5 0v3.5A1.75 1.75 0 0 1 12.25 14h-8.5A1.75 1.75 0 0 1 2 12.25v-8.5C2 2.784 2.784 2 3.75 2Zm6.854-1h4.146a.25.25 0 0 1 .25.25v4.146a.25.25 0 0 1-.427.177L13.03 4.03 9.28 7.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.75-3.75-1.543-1.543A.25.25 0 0 1 10.604 1Z"></path>
+</svg>
+        Visit site
+</a>
+        <button data-show-dialog-id="pages-unpublish-site-dialog" type="button" data-view-component="true" class="Button--danger Button--secondary Button--medium Button">  <span class="Button-content">
+    <span class="Button-label">Unpublish site</span>
+  </span>
+</button>
+        
+<dialog-helper>
+  <dialog id="pages-unpublish-site-dialog" aria-modal="true" aria-labelledby="pages-unpublish-site-dialog-title" aria-describedby="pages-unpublish-site-dialog-description" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-medium Overlay--motion-scaleFade Overlay--disableScroll">
+    <div data-view-component="true" class="Overlay-header">
+  <div class="Overlay-headerContentWrap">
+    <div class="Overlay-titleWrap">
+      <h1 class="Overlay-title " id="pages-unpublish-site-dialog-title">
+        Unpublish iSTEM-AI/GKB
+      </h1>
+        
+    </div>
+    <div class="Overlay-actionWrap">
+      <button data-close-dialog-id="pages-unpublish-site-dialog" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg></button>
+    </div>
+  </div>
+  
+</div>
+      <scrollable-region data-labelled-by="pages-unpublish-site-dialog-title" data-catalyst="" style="overflow: auto;">
+        <div data-view-component="true" class="Overlay-body">            <p>
+              Unpublishing will remove this GitHub Pages site and prevent it from being served,
+              but it will not prevent it from being rebuilt. To completely disable the site,
+                remove the GitHub Actions workflow that builds the page.
+            </p>
+</div>
+      </scrollable-region>
+      <div data-view-component="true" class="Overlay-footer Overlay-footer--alignEnd Overlay-footer--divided">            <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" class="button_to" action="/iSTEM-AI/GKB/settings/pages/deployment" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="delete" autocomplete="off"><input type="hidden" name="authenticity_token" value="iosd2POaTaiAgnXPcyPgxTlIZqfkO05zqFjM1YzsJw7IzEzFvQDiUEDMyo5ymUtgZ215N7FS4y1Ibw52NuSQNA" autocomplete="off"><input class="btn flex-self-start Button--danger" type="submit" value="Unpublish site"></form>
+</div>
+</dialog></dialog-helper>
+    </div>
+  </div>
+
+
+
+
+
+<h2 data-view-component="true" class="tmp-mt-3 text-normal mb-1 tmp-mb-1">Build and deployment</h2>
+
+
+<pages-build-type class="pages-build-type" current="workflow" data-catalyst="">
+
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="/iSTEM-AI/GKB/settings/pages/build_type" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off"><input type="hidden" name="authenticity_token" value="FQf-DXSXNDGbRM7BtRgyitwbqajq8okAtZM44NivGaedFHAjgCnoGWzWxTrSJLHAyxYS6KyoZw9h5XFk7kg8_A">
+    <label id="pages-source-label">Source</label>
+<div class="d-flex flex-items-center mt-1">
+    <action-menu data-select-variant="single" data-view-component="true" data-catalyst="" data-ready="true">
+  <focus-group direction="vertical" mnemonics="" retain="">
+    <button id="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-button" popovertarget="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-overlay" aria-labelledby="pages-source-label pages-source-value" aria-controls="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-list" aria-haspopup="true" type="button" data-view-component="true" class="Button--secondary Button--medium Button">  <span class="Button-content">
+    <span class="Button-label"><span id="pages-source-value">GitHub Actions</span></span>
+  </span>
+    <span class="Button-visual Button-trailingAction">
+      <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+    </span>
+</button>
+
+
+<anchored-position data-target="action-menu.overlay" id="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-overlay" anchor="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-button" align="start" side="outside-bottom" anchor-offset="normal" popover="auto" data-view-component="true" style="inset: 427px auto auto 280px;">
+  <div data-view-component="true" class="Overlay Overlay--size-small">
+    
+      <div data-view-component="true" class="Overlay-body Overlay-body--paddingNone">          <action-list data-catalyst="">
+  <div data-view-component="true">
+    <ul aria-labelledby="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-button" id="action-menu-8d36b884-9b60-4471-a210-5848c3edcedd-list" role="menu" data-view-component="true" class="ActionListWrap--inset ActionListWrap">
+                <li data-action="click:pages-build-type#buildWorkflow" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem ActionListItem--disabled">
+    
+    
+    <button tabindex="-1" id="item-2a1da205-175f-4b31-af1c-4c51aecea9a2" type="button" role="menuitemradio" aria-disabled="true" aria-checked="true" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      <span data-view-component="true" class="ActionListItem-descriptionWrap">
+        <span data-view-component="true" class="ActionListItem-label">
+                  GitHub Actions
+        <input hidden="" data-targets="pages-build-type.types" value="workflow" name="build_type" checked="" disabled="">
+
+</span>      <span data-view-component="true" class="ActionListItem-description">            Best for using frameworks and customizing your build process
+</span>
+</span></button>
+  
+</li>
+                <li data-action="click:pages-build-type#buildLegacy keydown:pages-build-type#buildLegacy" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <button tabindex="-1" id="item-fbf0b720-1f74-48d3-875f-b906672648de" type="button" role="menuitemradio" aria-checked="false" data-view-component="true" class="ActionListContent">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      <span data-view-component="true" class="ActionListItem-descriptionWrap">
+        <span data-view-component="true" class="ActionListItem-label">
+                  <span> Deploy from a branch</span>
+        <input hidden="" data-targets="pages-build-type.types" value="legacy" name="build_type">
+
+</span>      <span data-view-component="true" class="ActionListItem-description">Classic Pages experience</span>
+</span></button>
+  
+</li>
+</ul>    
+</div></action-list>
+
+
+</div>
+      
+</div></anchored-position>  </focus-group>
+</action-menu>    <svg aria-label="Page source has been saved" aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check pages-build-type-status-indicator color-fg-success">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+    <span data-target="pages-build-type.output"></span>
+</div>
+
+</form>
+  <div class="build-type build-type-legacy tmp-mt-3 tmp-mb-4">
+    <pages-jekyll-config data-initial-source="" data-initial-subdir="/" data-initial-branch="main" data-catalyst="">
+  <!-- '"` --><!-- </textarea></xmp> --><form data-target="pages-jekyll-config.form" data-turbo="false" action="/iSTEM-AI/GKB/settings/pages/source" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off"><input type="hidden" name="authenticity_token" value="m92mh_OLpp6D0rxqeR3dFrrpmBrpOHWPBH2nIHSoC0DLFb69nAwRxxpxEX6Y4CSmFCIz8IzT52961YaeaKK3zA" autocomplete="off">
+    <input type="hidden" name="show_tip" id="show_tip" autocomplete="off">
+    <strong>Branch</strong>
+    <p>
+        GitHub Pages is currently disabled.
+          Select a source below to enable GitHub Pages for this repository.
+      <a class="Link--inTextBlock" href="https://docs.github.com/articles/configuring-a-publishing-source-for-github-pages/">Learn more about configuring the publishing source for your site</a>.
+    </p>
+      <div class="d-flex flex-wrap flex-items-center gap-2 tmp-mb-4">
+        <span>
+          <select-panel data-target="pages-jekyll-config.branchSelector" data-action="itemActivated:pages-jekyll-config#selectBranch" data-select-variant="single" data-fetch-strategy="local" data-open-on-load="false" data-dynamic-label="true" id="pages_select_branch" anchor-align="start" anchor-side="outside-bottom" data-view-component="true" data-catalyst="">
+  <dialog-helper>
+    <button id="pages_select_branch-button" aria-controls="pages_select_branch-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--medium Button text-bold">  <span class="Button-content">
+      <span class="Button-visual Button-leadingVisual">
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-git-branch color-fg-muted">
+    <path d="M9.5 3.25a2.25 2.25 0 1 1 3 2.122V6A2.5 2.5 0 0 1 10 8.5H6a1 1 0 0 0-1 1v1.128a2.251 2.251 0 1 1-1.5 0V5.372a2.25 2.25 0 1 1 1.5 0v1.836A2.493 2.493 0 0 1 6 7h4a1 1 0 0 0 1-1v-.628A2.25 2.25 0 0 1 9.5 3.25Zm-6 0a.75.75 0 1 0 1.5 0 .75.75 0 0 0-1.5 0Zm8.25-.75a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5ZM4.25 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5Z"></path>
+</svg>
+      </span>
+    <span class="Button-label"><span class="color-fg-muted"> </span><span>
+          main
+</span></span>
+  </span>
+    <span class="Button-visual Button-trailingAction">
+      <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+    </span>
+</button>
+
+    <dialog id="pages_select_branch-dialog" aria-labelledby="pages_select_branch-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
+      <div data-view-component="true" class="Overlay-header Overlay-header--divided">
+  <div class="Overlay-headerContentWrap">
+    <div class="Overlay-titleWrap">
+      <h1 class="Overlay-title " id="pages_select_branch-dialog-title">
+        Select branch
+      </h1>
+        
+    </div>
+    <div class="Overlay-actionWrap">
+      <button data-close-dialog-id="pages_select_branch-dialog" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg></button>
+    </div>
+  </div>
+  <div data-view-component="true" class="Overlay-headerFilter">            <div data-target="select-panel.bannerErrorElement" hidden="">
+              <x-banner data-dismiss-scheme="none" data-view-component="true" data-catalyst="">
+  <div data-view-component="true" class="Banner flash Banner--error flash-error mb-2 tmp-mb-2">
+      <div class="Banner-visual">
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-stop">
+    <path d="M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path>
+</svg>
+      </div>
+    <div data-view-component="true" class="Banner-message">
+      <p class="Banner-title" data-target="x-banner.titleText">
+                  </p><h2 class="f6 text-normal">Sorry, something went wrong.</h2>
+<p></p>
+</div></div></x-banner>            </div>
+            <remote-input aria-owns="pages_select_branch-body" data-target="select-panel.remoteInput" data-view-component="true">
+                <primer-text-field class="FormControl width-full FormControl--fullWidth" data-catalyst="">
+      <label for="pages_select_branch-filter" id="label-84bdee0f-b241-49dc-a540-d83d5a6dacdb" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
+        Filter
+</label>    
+  <div class="FormControl-input-wrap FormControl-input-wrap--leadingVisual">
+      <span class="FormControl-input-leadingVisualWrap">
+        <svg data-target="primer-text-field.leadingVisual" aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-search FormControl-input-leadingVisual">
+    <path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"></path>
+</svg>
+          <span hidden="hidden" data-target="primer-text-field.leadingSpinner" data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+      </span>
+    
+      <input id="pages_select_branch-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-84bdee0f-b241-49dc-a540-d83d5a6dacdb" class="form-control FormControl-input FormControl-medium" name="filter" autocomplete="off" spellcheck="false">
+</div>
+      <div class="FormControl-inlineValidation" id="validation-84bdee0f-b241-49dc-a540-d83d5a6dacdb" hidden="hidden">
+  <span class="FormControl-inlineValidation--visual" data-target="primer-text-field.validationSuccessIcon" hidden=""><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
+    <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
+</svg></span>
+  <span class=" FormControl-inlineValidation--visual" data-target="primer-text-field.validationErrorIcon"><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-alert-fill">
+    <path d="M4.855.708c.5-.896 1.79-.896 2.29 0l4.675 8.351a1.312 1.312 0 0 1-1.146 1.954H1.33A1.313 1.313 0 0 1 .183 9.058ZM7 7V3H5v4Zm-1 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"></path>
+</svg></span>
+  <span></span>
+</div>
+    
+</primer-text-field>
+</remote-input></div>
+</div>      <div data-view-component="true" class="Overlay-body p-0 tmp-p-0">
+        <focus-group direction="vertical" mnemonics="" retain="">
+          <live-region data-target="select-panel.liveRegion"><template shadowrootmode="open"><style>
+:host {
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+</style><div id="polite" aria-live="polite" aria-atomic="true"></div><div id="assertive" aria-live="assertive" aria-atomic="true"></div></template></live-region>
+          <div data-fetch-strategy="local" data-target="select-panel.list" data-view-component="true">
+            <div id="pages_select_branch-body">
+                <action-list data-catalyst="">
+  <div data-view-component="true">
+    <ul aria-label="Select branch options" id="pages_select_branch-list" role="listbox" data-view-component="true" class="ActionListWrap p-2 tmp-p-2">
+                <li name="source" value="main" replace_text="main" data-name="main" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <button id="item-d85e10ad-d728-4c0a-ba40-4400df4fb5e8" type="button" role="option" aria-selected="true" data-view-component="true" class="ActionListContent" tabindex="0">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          main
+</span>      
+</button>
+  
+</li>
+                <li name="source" replace_text="None" data-name="" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <button id="item-33bd6052-593a-439e-b91e-049c515f23ae" type="button" role="option" aria-selected="false" data-view-component="true" class="ActionListContent" tabindex="-1">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          None
+</span>      
+</button>
+  
+</li>
+</ul>    
+</div></action-list>
+
+            </div>
+            <div data-target="select-panel.noResults" class="SelectPanel-emptyPanel" hidden="">
+              <h2 class="v-align-middle m-3 f5">No results found</h2>
+            </div>
+</div>        </focus-group>
+</div>      
+</dialog>  </dialog-helper>
+</select-panel>        </span>
+        <span class="js-jekyll-source-dir ml-1">
+          <select-panel data-target="pages-jekyll-config.folderSelector" data-action="itemActivated:pages-jekyll-config#selectFolder" data-select-variant="single" data-fetch-strategy="local" data-open-on-load="false" data-dynamic-label="true" id="pages_select_dir" anchor-align="start" anchor-side="outside-bottom" data-view-component="true" data-catalyst="">
+  <dialog-helper>
+    <button id="pages_select_dir-button" aria-controls="pages_select_dir-dialog" aria-haspopup="dialog" aria-expanded="false" type="button" data-view-component="true" class="Button--secondary Button--medium Button text-bold">  <span class="Button-content">
+      <span class="Button-visual Button-leadingVisual">
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-file-directory-fill color-fg-muted">
+    <path d="M1.75 1A1.75 1.75 0 0 0 0 2.75v10.5C0 14.216.784 15 1.75 15h12.5A1.75 1.75 0 0 0 16 13.25v-8.5A1.75 1.75 0 0 0 14.25 3H7.5a.25.25 0 0 1-.2-.1l-.9-1.2C6.07 1.26 5.55 1 5 1H1.75Z"></path>
+</svg>
+      </span>
+    <span class="Button-label"><span class="color-fg-muted"> </span><span>
+          / (root)
+</span></span>
+  </span>
+    <span class="Button-visual Button-trailingAction">
+      <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-triangle-down">
+    <path d="m4.427 7.427 3.396 3.396a.25.25 0 0 0 .354 0l3.396-3.396A.25.25 0 0 0 11.396 7H4.604a.25.25 0 0 0-.177.427Z"></path>
+</svg>
+    </span>
+</button>
+
+    <dialog id="pages_select_dir-dialog" aria-labelledby="pages_select_dir-dialog-title" data-target="select-panel.dialog" style="position: absolute;" data-view-component="true" class="Overlay Overlay-whenNarrow Overlay--size-small-portrait">
+      <div data-view-component="true" class="Overlay-header Overlay-header--divided">
+  <div class="Overlay-headerContentWrap">
+    <div class="Overlay-titleWrap">
+      <h1 class="Overlay-title " id="pages_select_dir-dialog-title">
+        Select folder
+      </h1>
+        
+    </div>
+    <div class="Overlay-actionWrap">
+      <button data-close-dialog-id="pages_select_dir-dialog" aria-label="Close" type="button" data-view-component="true" class="close-button Overlay-closeButton"><svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg></button>
+    </div>
+  </div>
+  <div data-view-component="true" class="Overlay-headerFilter">            <div data-target="select-panel.bannerErrorElement" hidden="">
+              <x-banner data-dismiss-scheme="none" data-view-component="true" data-catalyst="">
+  <div data-view-component="true" class="Banner flash Banner--error flash-error mb-2 tmp-mb-2">
+      <div class="Banner-visual">
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-stop">
+    <path d="M4.47.22A.749.749 0 0 1 5 0h6c.199 0 .389.079.53.22l4.25 4.25c.141.14.22.331.22.53v6a.749.749 0 0 1-.22.53l-4.25 4.25A.749.749 0 0 1 11 16H5a.749.749 0 0 1-.53-.22L.22 11.53A.749.749 0 0 1 0 11V5c0-.199.079-.389.22-.53Zm.84 1.28L1.5 5.31v5.38l3.81 3.81h5.38l3.81-3.81V5.31L10.69 1.5ZM8 4a.75.75 0 0 1 .75.75v3.5a.75.75 0 0 1-1.5 0v-3.5A.75.75 0 0 1 8 4Zm0 8a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path>
+</svg>
+      </div>
+    <div data-view-component="true" class="Banner-message">
+      <p class="Banner-title" data-target="x-banner.titleText">
+                  </p><h2 class="f6 text-normal">Sorry, something went wrong.</h2>
+<p></p>
+</div></div></x-banner>            </div>
+            <remote-input aria-owns="pages_select_dir-body" data-target="select-panel.remoteInput" data-view-component="true">
+                <primer-text-field class="FormControl width-full FormControl--fullWidth" data-catalyst="">
+      <label for="pages_select_dir-filter" id="label-d65101ae-03bb-40a0-a2bc-025acfaed4d6" class="sr-only FormControl-label position-absolute sr-only FormControl-label">
+        Filter
+</label>    
+  <div class="FormControl-input-wrap FormControl-input-wrap--leadingVisual">
+      <span class="FormControl-input-leadingVisualWrap">
+        <svg data-target="primer-text-field.leadingVisual" aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-search FormControl-input-leadingVisual">
+    <path d="M10.68 11.74a6 6 0 0 1-7.922-8.982 6 6 0 0 1 8.982 7.922l3.04 3.04a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215ZM11.5 7a4.499 4.499 0 1 0-8.997 0A4.499 4.499 0 0 0 11.5 7Z"></path>
+</svg>
+          <span hidden="hidden" data-target="primer-text-field.leadingSpinner" data-view-component="true">
+  <svg style="box-sizing: content-box; color: var(--color-icon-primary);" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true" data-view-component="true" class="anim-rotate">
+    <circle cx="8" cy="8" r="7" stroke="currentColor" stroke-opacity="0.25" stroke-width="2" vector-effect="non-scaling-stroke" fill="none"></circle>
+    <path d="M15 8a7.002 7.002 0 00-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"></path>
+</svg>    <span class="sr-only">Loading</span>
+</span>
+      </span>
+    
+      <input id="pages_select_dir-filter" type="search" autofocus="autofocus" data-target="primer-text-field.inputElement select-panel.filterInputTextField" aria-describedby="validation-d65101ae-03bb-40a0-a2bc-025acfaed4d6" class="form-control FormControl-input FormControl-medium" name="filter" autocomplete="off" spellcheck="false">
+</div>
+      <div class="FormControl-inlineValidation" id="validation-d65101ae-03bb-40a0-a2bc-025acfaed4d6" hidden="hidden">
+  <span class="FormControl-inlineValidation--visual" data-target="primer-text-field.validationSuccessIcon" hidden=""><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-check-circle-fill">
+    <path d="M6 0a6 6 0 1 1 0 12A6 6 0 0 1 6 0Zm-.705 8.737L9.63 4.403 8.392 3.166 5.295 6.263l-1.7-1.702L2.356 5.8l2.938 2.938Z"></path>
+</svg></span>
+  <span class=" FormControl-inlineValidation--visual" data-target="primer-text-field.validationErrorIcon"><svg aria-hidden="true" data-component="Octicon" height="12" viewBox="0 0 12 12" version="1.1" width="12" data-view-component="true" class="octicon octicon-alert-fill">
+    <path d="M4.855.708c.5-.896 1.79-.896 2.29 0l4.675 8.351a1.312 1.312 0 0 1-1.146 1.954H1.33A1.313 1.313 0 0 1 .183 9.058ZM7 7V3H5v4Zm-1 3a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"></path>
+</svg></span>
+  <span></span>
+</div>
+    
+</primer-text-field>
+</remote-input></div>
+</div>      <div data-view-component="true" class="Overlay-body p-0 tmp-p-0">
+        <focus-group direction="vertical" mnemonics="" retain="">
+          <live-region data-target="select-panel.liveRegion"><template shadowrootmode="open"><style>
+:host {
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+</style><div id="polite" aria-live="polite" aria-atomic="true"></div><div id="assertive" aria-live="assertive" aria-atomic="true"></div></template></live-region>
+          <div data-fetch-strategy="local" data-target="select-panel.list" data-view-component="true">
+            <div id="pages_select_dir-body">
+                <action-list data-catalyst="">
+  <div data-view-component="true">
+    <ul aria-label="Select folder options" id="pages_select_dir-list" role="listbox" data-view-component="true" class="ActionListWrap p-2 tmp-p-2">
+                <li name="source_dir" value="/" replace_text="/ (root)" data-name="/" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <button id="item-1c07f5f0-675a-40d4-9899-85b6aa5d968d" type="button" role="option" aria-selected="true" data-view-component="true" class="ActionListContent" tabindex="0">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          / (root)
+</span>      
+</button>
+  
+</li>
+                <li name="source_dir" value="/docs" replace_text="/docs" data-name="/docs" data-targets="action-list.items" role="none" data-view-component="true" class="ActionListItem">
+    
+    
+    <button id="item-e721b1fb-55f9-4b41-859e-a00e7e3ab1f1" type="button" role="option" aria-selected="false" data-view-component="true" class="ActionListContent" tabindex="-1">
+        <span class="ActionListItem-visual ActionListItem-action--leading">
+          <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check ActionListItem-singleSelectCheckmark">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        </span>
+      
+        <span data-view-component="true" class="ActionListItem-label">
+          /docs
+</span>      
+</button>
+  
+</li>
+</ul>    
+</div></action-list>
+
+            </div>
+            <div data-target="select-panel.noResults" class="SelectPanel-emptyPanel" hidden="">
+              <h2 class="v-align-middle m-3 f5">No results found</h2>
+            </div>
+</div>        </focus-group>
+</div>      
+</dialog>  </dialog-helper>
+</select-panel>        </span>
+          <button data-target="pages-jekyll-config.submitButton" data-action="click:pages-jekyll-config#submitForm" data-always-enabled="true" type="button" data-view-component="true" class="btn ml-1 tmp-ml-1">    Save
+</button>
+      </div>
+
+      <p class="mt-2">
+        Learn how to <a class="Link--inTextBlock" href="https://docs.github.com/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll">add a Jekyll theme</a> to your site.
+      </p>
+
+
+</form></pages-jekyll-config>
+
+  </div>
+
+    <div class="build-type build-type-workflow tmp-mt-3 tmp-mb-4">
+        <div class="mb-2">
+          <p class="mt-2">Use a suggested workflow, <a class="Link--inTextBlock" href="/iSTEM-AI/GKB/actions/new">browse all workflows</a>, or
+            <a class="Link--inTextBlock" href="/iSTEM-AI/GKB/new/main?filename=.github%2Fworkflows%2F&amp;workflow_template=ci%2Fblank">create your own</a>.
+          </p>
+            <div data-view-component="true" class="d-flex flex-wrap flex-sm-wrap">
+                <div style="min-width: 12em;" data-view-component="true" class="tmp-p-3 tmp-mt-3 tmp-mr-3 border color-border-muted rounded-2 flex-1 d-flex flex-column">
+  <div data-view-component="true" class="d-flex flex-justify-between">
+    <p>
+      <strong>GitHub Pages Jekyll</strong><br>
+      <span class="text-small color-fg-subtle">By GitHub Actions</span>
+    </p>
+      <div class="CircleBadge" style="background-color: var(--bgColor-white, var(--color-scale-white)); width: 40px; height: 40px;">
+        <img class="CircleBadge-icon" src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjQiIGhlaWdodD0iNjQiIHZpZXdCb3g9IjIgNy41IDIwIDExIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxyZWN0IHdpZHRoPSIyNSIgaGVpZ2h0PSIyNSIgZmlsbD0id2hpdGUiLz48cGF0aCBvcGFjaXR5PSIwLjEiIGQ9Ik0xMy4xMzggMy40MDdDMTMuMTI4NiAzLjQ0NDc1IDEzLjEyODYgMy40ODQyNSAxMy4xMzggMy41MjJDMTMuMTM4IDMuNTIyIDEzLjI2IDQuMzM2IDEzLjExOSA0LjY5OUw3LjM0NCAyMC4wNDFDNi45MzIgMjEuMTcgNy40ODQgMjIuNDI0IDguNTkxIDIyLjg1NEM5LjY5NyAyMy4yODQgMTAuOTI1IDIyLjczIDExLjM2NiAyMS42MUwxNy4xNDEgNi4yNjlDMTcuMjUzIDUuOTcyIDE3LjkwMSA1LjM4OSAxNy45MDEgNS4zODlDMTcuOTI4MyA1LjM2MjM3IDE3Ljk1MzEgNS4zMzMyNCAxNy45NzUgNS4zMDJWNS4yOTJDMTcuOTc1IDUuMjgzIDE3Ljk4NSA1LjI4MyAxNy45ODUgNS4yNzNDMTguMTM1IDQuODgxIDE3LjE2OSA0LjEzNSAxNS44MzggMy42MDhDMTQuNTA3IDMuMDgyIDEzLjI5OCAyLjk3NyAxMy4xNDggMy4zNzhDMTMuMTQ4IDMuMzc4IDEzLjEzOCAzLjM4OCAxMy4xMzggMy40MDhWMy40MDdaIiBmaWxsPSJibGFjayIvPjxwYXRoIGQ9Ik0xMi45NyAzLjI3M0MxMi45NjA2IDMuMzEwNzYgMTIuOTYwNiAzLjM1MDI0IDEyLjk3IDMuMzg4QzEyLjk3IDMuMzg4IDEzLjA5MiA0LjIwMiAxMi45NTEgNC41NjVMNy4xNzYgMTkuOTA2QzYuNzY0IDIxLjAzNiA3LjMxNyAyMi4yOSA4LjQyMyAyMi43MkM5LjUzIDIzLjE1IDEwLjc1OCAyMi41OTYgMTEuMTk4IDIxLjQ3NkwxNi45NzMgNi4xMzVDMTcuMDg2IDUuODM4IDE3LjczMyA1LjI1NSAxNy43MzMgNS4yNTVDMTcuNzYwMyA1LjIyODM3IDE3Ljc4NTEgNS4xOTkyNCAxNy44MDcgNS4xNjhWNS4xNThDMTcuODA3IDUuMTQ5IDE3LjgxNyA1LjE0OSAxNy44MTcgNS4xMzlDMTcuOTY3IDQuNzQ3IDE3LjAwMSA0LjAwMSAxNS42NyAzLjQ3NEMxNC4zMzkgMi45NDggMTMuMTMgMi44NDMgMTIuOTggMy4yNDRDMTIuOTggMy4yNTQgMTIuOTggMy4yNjQgMTIuOTcgMy4yNzRWMy4yNzNaIiBmaWxsPSJ1cmwoI3BhaW50MF9saW5lYXJfMl8xNCkiLz48cGF0aCBkPSJNMTQuNzg5IDEwLjIxMkwxMC42MTcgMjEuMjc1QzEwLjMwNyAyMi4wNyA5LjQxNyAyMi40ODEgOC42MiAyMi4xNjVDNy44MjMgMjEuODUgNy40MDEgMjAuOTIxIDcuNjkyIDIwLjEyN0wxMC4zNTQgMTMuMDU0QzEwLjM1NCAxMy4wNTQgMTAuNjgzIDEyLjUwOSAxMS4zMzkgMTIuMTE3QzExLjk5NSAxMS43MjQgMTIuNTI5IDExLjgxIDEzLjI1MSAxMS40ODVDMTMuOTgyIDExLjE1OSAxNC43OSAxMC4yMTIgMTQuNzkgMTAuMjEySDE0Ljc4OVoiIGZpbGw9InVybCgjcGFpbnQxX2xpbmVhcl8yXzE0KSIvPjxwYXRoIGQ9Ik0xNi44MSA0LjgyQzE2Ljg5NCA0LjU5OCAxNi4yOTYgNC4xNTYgMTUuNDc1IDMuODMzQzE0LjY1NSAzLjUwOSAxMy45MjEgMy40MjYgMTMuODM4IDMuNjQ4QzEzLjc1NSAzLjg2OSAxNC4zNTMgNC4zMTEgMTUuMTc0IDQuNjM0QzE1Ljk5NSA0Ljk1OCAxNi43MjggNS4wNDEgMTYuODExIDQuODE5TDE2LjgxIDQuODJaIiBmaWxsPSIjMzMzMzMzIi8+PHBhdGggb3BhY2l0eT0iMC4zIiBkPSJNMTIuOTMgMy4zODdDMTIuOTMgMy4zODcgMTMuMDUxIDQuMTk4IDEyLjkxMiA0LjU2MUw3LjE3NSAxOS44NTlDNi43NjUgMjAuOTg1IDcuMzE1IDIyLjIzNSA4LjQxMyAyMi42NjVDOC42IDIyLjc0MSA4Ljc5NSAyMi43ODkgOC45OTEgMjIuNzk4QzguNjIzIDIyLjUxMiA4LjM1NSAyMi4xMTIgOC4yMjYgMjEuNjU4QzguMDk3IDIxLjIwNCA4LjExNCAyMC43MjIgOC4yNzQgMjAuMjc4TDEzLjg5OSA1LjI4NkMxMy44OTkgNS4yODYgMTMuMTI2IDQuNTUxIDEyLjkzIDMuMzg2VjMuMzg3WiIgZmlsbD0id2hpdGUiLz48ZyBvcGFjaXR5PSIwLjUiPjxwYXRoIG9wYWNpdHk9IjAuNSIgZD0iTTExLjA4NiAxMy40MjdDMTEuMTA4MyAxMy40MjY3IDExLjEzMDQgMTMuNDIyMSAxMS4xNTA5IDEzLjQxMzNDMTEuMTcxNCAxMy40MDQ1IDExLjE5IDEzLjM5MTggMTEuMjA1NiAxMy4zNzU4QzExLjIyMTIgMTMuMzU5OCAxMS4yMzM1IDEzLjM0MDkgMTEuMjQxOCAxMy4zMjAyQzExLjI1MDEgMTMuMjk5NSAxMS4yNTQzIDEzLjI3NzMgMTEuMjU0IDEzLjI1NUMxMS4yNTQzIDEzLjIzMjcgMTEuMjUwMSAxMy4yMTA1IDExLjI0MTggMTMuMTg5OEMxMS4yMzM1IDEzLjE2OTEgMTEuMjIxMiAxMy4xNTAyIDExLjIwNTYgMTMuMTM0MkMxMS4xOSAxMy4xMTgyIDExLjE3MTQgMTMuMTA1NSAxMS4xNTA5IDEzLjA5NjdDMTEuMTMwNCAxMy4wODc5IDExLjEwODMgMTMuMDgzMyAxMS4wODYgMTMuMDgzQzExLjA0MTEgMTMuMDgzOCAxMC45OTgzIDEzLjEwMjMgMTAuOTY3IDEzLjEzNDZDMTAuOTM1NyAxMy4xNjY4IDEwLjkxODUgMTMuMjEwMSAxMC45MTkgMTMuMjU1QzEwLjkxODUgMTMuMjk5OSAxMC45MzU3IDEzLjM0MzIgMTAuOTY3IDEzLjM3NTRDMTAuOTk4MyAxMy40MDc3IDExLjA0MTEgMTMuNDI2MiAxMS4wODYgMTMuNDI3VjEzLjQyN1pNMTIuMTc2IDE0Ljc0NEMxMi4zMTUgMTQuNzQ0IDEyLjQyOCAxNC42MjggMTIuNDI4IDE0LjQ4NkMxMi40MjggMTQuMzQ0IDEyLjMxNSAxNC4yMjggMTIuMTc2IDE0LjIyOEMxMi4wMzcgMTQuMjI4IDExLjkyNSAxNC4zNDQgMTEuOTI1IDE0LjQ4NkMxMS45MjUgMTQuNjI4IDEyLjAzNyAxNC43NDQgMTIuMTc2IDE0Ljc0NFpNMTAuNTA5IDE2LjQ0MkMxMC43NzEgMTYuNDQyIDEwLjk4NCAxNi4yMjQgMTAuOTg0IDE1Ljk1NkMxMC45ODQgMTUuNjg4IDEwLjc3MSAxNS40NjkgMTAuNTA5IDE1LjQ2OUMxMC4yNDYgMTUuNDY5IDEwLjAzNCAxNS42ODcgMTAuMDM0IDE1Ljk1NkMxMC4wMzQgMTYuMjI1IDEwLjI0NiAxNi40NDIgMTAuNTA5IDE2LjQ0MlpNOS43NDUgMTcuMTFDOS44ODQgMTcuMTEgOS45OTcgMTYuOTk1IDkuOTk3IDE2Ljg1M0M5Ljk5NyAxNi43MTEgOS44ODQgMTYuNTk1IDkuNzQ1IDE2LjU5NUM5LjYwNiAxNi41OTUgOS40OTQgMTYuNzEgOS40OTQgMTYuODUzQzkuNDk0IDE2Ljk5NiA5LjYwNiAxNy4xMSA5Ljc0NSAxNy4xMVpNMTAuNzQyIDE4LjkzM0MxMC43ODY5IDE4LjkzMjIgMTAuODI5NyAxOC45MTM3IDEwLjg2MSAxOC44ODE0QzEwLjg5MjMgMTguODQ5MiAxMC45MDk1IDE4LjgwNTkgMTAuOTA5IDE4Ljc2MUMxMC45MDkzIDE4LjcxNjMgMTAuODkxOSAxOC42NzMyIDEwLjg2MDYgMTguNjQxMkMxMC44Mjk0IDE4LjYwOTIgMTAuNzg2NyAxOC41OTA4IDEwLjc0MiAxOC41OUMxMC42OTcxIDE4LjU5MDUgMTAuNjU0MiAxOC42MDg4IDEwLjYyMjcgMTguNjQwOEMxMC41OTEzIDE4LjY3MjkgMTAuNTczNyAxOC43MTYxIDEwLjU3NCAxOC43NjFDMTAuNTczNyAxOC43ODMzIDEwLjU3NzkgMTguODA1NSAxMC41ODYyIDE4LjgyNjJDMTAuNTk0NSAxOC44NDY5IDEwLjYwNjggMTguODY1OCAxMC42MjI0IDE4Ljg4MThDMTAuNjM4IDE4Ljg5NzggMTAuNjU2NiAxOC45MTA1IDEwLjY3NzEgMTguOTE5M0MxMC42OTc2IDE4LjkyODEgMTAuNzE5NyAxOC45MzI3IDEwLjc0MiAxOC45MzNWMTguOTMzWiIgZmlsbD0id2hpdGUiLz48L2c+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJwYWludDBfbGluZWFyXzJfMTQiIHgxPSIxMC4xNDIiIHkxPSI3LjY5NSIgeDI9IjE1LjEzMjMiIHkyPSI4LjI3MzE2IiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHN0b3Agc3RvcC1jb2xvcj0iIzkxOTE5MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0id2hpdGUiLz48L2xpbmVhckdyYWRpZW50PjxsaW5lYXJHcmFkaWVudCBpZD0icGFpbnQxX2xpbmVhcl8yXzE0IiB4MT0iOS44NDIiIHkxPSIxMi44NjkiIHgyPSIxMi44Njk1IiB5Mj0iMTMuMjkxMyIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPjxzdG9wIHN0b3AtY29sb3I9IiM5OTAwMDAiLz48c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNFODAwMDAiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48L3N2Zz4K" alt="GitHub Pages Jekyll logo">
+      </div>
+</div>  <p class="color-fg-subtle tmp-mb-4 wb-break-word tmp-pr-3 flex-1" style="min-height:3.5em;">Package a Jekyll site with GitHub Pages dependencies preinstalled.</p>
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="/iSTEM-AI/GKB/new/main" accept-charset="UTF-8" method="get">
+    <input type="hidden" name="filename" id="filename" value=".github/workflows/jekyll-gh-pages.yml" autocomplete="off">
+    <input type="hidden" name="pages_workflow_template" id="pages_workflow_template" value="pages/jekyll-gh-pages" autocomplete="off">
+    <button aria-label="Configure GitHub Pages Jekyll" type="submit" data-view-component="true" class="tmp-px-3 Button--secondary Button--medium Button">  <span class="Button-content">
+    <span class="Button-label">Configure</span>
+  </span>
+</button>
+</form></div>
+                <div style="min-width: 12em;" data-view-component="true" class="tmp-p-3 tmp-mt-3 tmp-mr-3 border color-border-muted rounded-2 flex-1 d-flex flex-column">
+  <div data-view-component="true" class="d-flex flex-justify-between">
+    <p>
+      <strong>Static HTML</strong><br>
+      <span class="text-small color-fg-subtle">By GitHub Actions</span>
+    </p>
+      <div class="CircleBadge" style="background-color: var(--bgColor-white, var(--color-scale-white)); width: 40px; height: 40px;">
+        <img class="CircleBadge-icon" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJub25lIiBoZWlnaHQ9IjQ4IiB3aWR0aD0iNDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHBhdGggZD0iTTEwLjA5NCA0NC4xNDVMNyA5LjQzM2gzNEwzNy45MDIgNDQuMTQgMjMuOTggNDh6IiBmaWxsPSIjZTQ0ZDI2Ii8+PHBhdGggZD0iTTI0IDQ1LjA0OWwxMS4yNS0zLjEyIDIuNjQ4LTI5LjY1OEgyNHoiIGZpbGw9IiNmMTY1MjkiLz48cGF0aCBkPSJNMjQgMjUuMTQ1aC01LjYzMmwtLjM5LTQuMzZIMjRWMTYuNTNIMTMuMzI3bC4xMDIgMS4xNDIgMS4wNDYgMTEuNzMxSDI0ek0yNCAzNi4yMDJsLS4wMTkuMDA1LTQuNzQtMS4yOC0uMzAzLTMuMzk2aC00LjI3M2wuNTk2IDYuNjg1IDguNzIgMi40Mi4wMTktLjAwNXoiIGZpbGw9IiNlYmViZWIiLz48ZyBmaWxsPSIjMDAwIj48cGF0aCBkPSJNMTAuMTYzIDBoMi4xNjN2Mi4xMzhoMS45OFYwaDIuMTYydjYuNDczaC0yLjE2M1Y0LjMwNWgtMS45Nzh2Mi4xNjhoLTIuMTY0VjB6TTE5LjMxMyAyLjE0N2gtMS45MDRWMGg1Ljk3MnYyLjE0N2gtMS45MDV2NC4zMjZoLTIuMTYzVjIuMTQ3ek0yNC4zMjkgMGgyLjI1NWwxLjM4OCAyLjI3NEwyOS4zNTggMGgyLjI1NnY2LjQ3M0gyOS40NlYzLjI2NWwtMS40ODggMi4zMDFoLS4wMzdsLTEuNDktMi4zMDF2My4yMDhIMjQuMzN6TTMyLjY5IDBoMi4xNjV2NC4zMzNoMy4wNDJ2Mi4xNEgzMi42OXoiLz48L2c+PHBhdGggZD0iTTIzLjk4NSAyNS4xNDV2NC4yNThoNS4yNDJsLS40OTQgNS41Mi00Ljc0OCAxLjI4MnY0LjQzbDguNzI2LTIuNDIuMDY0LS43MTkgMS0xMS4yMDcuMTA0LTEuMTQ0aC0xLjE0N3pNMjMuOTg1IDE2LjUyOXY0LjI1NmgxMC4yODJsLjA4NS0uOTU2LjE5NC0yLjE1OC4xMDItMS4xNDJ6IiBmaWxsPSIjZmZmIi8+PC9zdmc+" alt="Static HTML logo">
+      </div>
+</div>  <p class="color-fg-subtle tmp-mb-4 wb-break-word tmp-pr-3 flex-1" style="min-height:3.5em;">Deploy static files in a repository without a build.</p>
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="/iSTEM-AI/GKB/new/main" accept-charset="UTF-8" method="get">
+    <input type="hidden" name="filename" id="filename" value=".github/workflows/static.yml" autocomplete="off">
+    <input type="hidden" name="pages_workflow_template" id="pages_workflow_template" value="pages/static" autocomplete="off">
+    <button aria-label="Configure Static HTML" type="submit" data-view-component="true" class="tmp-px-3 Button--secondary Button--medium Button">  <span class="Button-content">
+    <span class="Button-label">Configure</span>
+  </span>
+</button>
+</form></div>
+</div>          <p class="tmp-mt-3">Workflow details will appear here once your site has been deployed. <a class="Link--inTextBlock" href="/iSTEM-AI/GKB/actions">View workflow runs.</a></p>
+        </div>
+    </div>
+</pages-build-type>
+
+  <div>
+    Your site was last deployed to the <a class="Link--inTextBlock" href="/iSTEM-AI/GKB/deployments?environment=github-pages#activity-log">github-pages</a> environment by
+    the <span><a class="Link--inTextBlock" href="/iSTEM-AI/GKB/actions/runs/49029075481">pages build and deployment</a></span> workflow.
+      <p><a class="Link--inTextBlock" href="https://docs.github.com/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-with-a-custom-github-actions-workflow">Learn more about deploying to GitHub Pages using custom workflows</a></p>
+  </div>
+
+
+    <h3 data-view-component="true" class="tmp-mt-4 text-normal">Custom domain</h3>
+    <div class="js-pages-domain-status" data-domain-status-url="pages/domain_status" data-domain-state="disabled">
+  <!-- '"` --><!-- </textarea></xmp> --><form data-turbo="false" action="/iSTEM-AI/GKB/settings/pages/cname" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off"><input type="hidden" name="authenticity_token" value="_RdzTDnskJfz8vJAKL7U1FYPD1YetFkGxcbrpyY4NlI7cMnXoV782PjAqa6Z2uwlQvIe8wYqdfjniTP-LoZkiA" autocomplete="off">
+    <dl class="mt-0">
+      <dt>
+        <label for="pages-cname-field" class="sr-only">Custom domain</label>
+        <p>
+          Custom domains allow you to serve your site from a domain other than <code>istem-ai.github.io</code>.
+          <a class="Link--inTextBlock" href="https://docs.github.com/pages/configuring-a-custom-domain-for-your-github-pages-site">Learn more about configuring custom domains</a>.
+        </p>
+      </dt>
+      <dd>
+        <div class="d-flex flex-wrap flex-items-center">
+          <div class="pr-1">
+            <input type="text" name="cname" id="pages-cname-field" value="" class="form-control tmp-pr-5" autocomplete="off" aria-describedby="pages-cname-field-error-message">
+          </div>
+          <div style="display:inline;">
+              <button type="submit" disabled="disabled" data-view-component="true" class="js-pages-cname-save-btn btn">    Save
+</button>
+            <input type="submit" value="Remove" class="btn btn-danger js-pages-cname-remove-btn" name="commit" disabled="">
+          </div>
+        </div>
+        <p style="display:flex;">
+          <span class="status" style="display:block;">
+          </span>
+          <span class="">
+            
+          </span>
+        </p>
+      </dd>
+    </dl>
+</form>  <hr style="clear:both;">
+  
+</div>
+
+
+
+  
+
+    <!-- '"` --><!-- </textarea></xmp> --><form class="js-merge-features-form" data-autosubmit="true" data-turbo="false" action="/iSTEM-AI/GKB/settings/pages/https_redirect" accept-charset="UTF-8" method="post"><input type="hidden" name="_method" value="put" autocomplete="off"><input type="hidden" name="authenticity_token" value="p_3uQ2uBbnQzMJLbtnlKl862ZLrWlHdQUps954SZcajm38z9vPYPuXHBNsvFaEpgw3N5gFcdr0FE4O6HPQfkFQ" autocomplete="off">
+  <div class="form-checkbox my-0 js-repo-option">
+    <input type="hidden" name="pages_https_redirect" value="0">
+    <input type="checkbox" name="pages_https_redirect" value="1" id="pages-https-redirect-feature" disabled="" checked="">
+    <label for="pages-https-redirect-feature">
+      Enforce HTTPS
+          <span class="note">
+            — Required for your site because you are using the default domain
+            (<code>istem-ai.github.io</code>)
+          </span>
+      <span class="status-indicator js-status-indicator">
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-check">
+    <path d="M13.78 4.22a.75.75 0 0 1 0 1.06l-7.25 7.25a.75.75 0 0 1-1.06 0L2.22 9.28a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018L6 10.94l6.72-6.72a.75.75 0 0 1 1.06 0Z"></path>
+</svg>
+        <svg aria-hidden="true" data-component="Octicon" height="16" viewBox="0 0 16 16" version="1.1" width="16" data-view-component="true" class="octicon octicon-x">
+    <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+</svg>
+      </span>
+    </label>
+    <p class="note">
+      HTTPS provides a layer of encryption that prevents others from snooping on or tampering with traffic to your site.<br>
+      When HTTPS is enforced, your site will only be served over HTTPS.
+      <a class="Link--inTextBlock" href="https://docs.github.com/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https">Learn more about securing your GitHub Pages site with HTTPS</a>.
+    </p>
+  </div>
+</form>
+
+
+    <div>
+      <div class="d-flex flex-items-center gap-2 tmp-mt-4 mb-1">
+        <h3 data-view-component="true" class="text-normal">
+          Visibility
+</h3>        <span data-view-component="true" class="Label Label--purple">GitHub Enterprise</span>
+      </div>
+      <p>
+        With a GitHub Enterprise account, you can restrict access to your GitHub Pages site by publishing it privately. You can use privately published sites to share your internal documentation or knowledge base with members of your enterprise. You can try GitHub Enterprise risk-free for 30 days.
+        <a target="_blank" data-analytics-event="{&quot;category&quot;:&quot;Suggestion&quot;,&quot;action&quot;:&quot;click to read docs&quot;,&quot;label&quot;:&quot;Learn more about the visibility of your GitHub Pages site&quot;}" href="https://docs.github.com/pages/getting-started-with-github-pages/changing-the-visibility-of-your-github-pages-site" data-view-component="true" class="Link Link--underline">Learn more about the visibility of your GitHub Pages site.</a>      </p>
+      <a data-analytics-event="{&quot;category&quot;:&quot;start_a_free_trial&quot;,&quot;action&quot;:&quot;click_to_set_up_enterprise_trial&quot;,&quot;label&quot;:&quot;ref_page:/iSTEM-AI/GKB/settings/pages;ref_cta:try_github_enterprise_risk_free_for_30_days;ref_loc:visibility;&quot;}" href="/account/enterprises/new" data-view-component="true" class="Button--secondary Button--medium Button">  <span class="Button-content">
+    <span class="Button-label">Start free for 30 days</span>
+  </span>
+</a>
+    </div>
+
+</div>
